@@ -864,9 +864,10 @@ try:
             lineList = tk.Toplevel(self.master)
             count = 0
             for line in self.lines:
+                tk.Label(lineList, text=f"{line[1][0][2]} - {line[1][-1][2]}").grid(row=count,column=0)
+                tk.Button(lineList, text=f"{line[0][0]}", bg=f"{line[-1]}", command=lambda line=line, station=None: self.lineinfo(line=line, station=None)).grid(row=count,column=1)
+                lineList.title(self.strings["Alle Linien (insgesamt /count)"].replace("/count", str(count+1)))
                 count += 1
-                tk.Button(lineList, text=f"{line[0][0]}", bg=f"{line[-1]}", command=lambda line=line, station=None: self.lineinfo(line=line, station=None)).pack()
-                lineList.title(self.strings["Alle Linien (insgesamt /count)"].replace("/count", str(count)))
         def delete_selected_connection(self):
             selected = self.listbox.curselection()
             if not selected:
@@ -996,7 +997,6 @@ try:
                 # Nach dem Laden generieren wir den Takt komplett live
                 self.generate_all_takte()
                 self.draw_lines()
-                messagebox.showinfo("Geladen", "Dein Netzplan wurde geladen und die Taktzeiten berechnet!")
         def draw_lines(self):
             self.canvas.delete("all")
             

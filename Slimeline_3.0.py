@@ -866,6 +866,7 @@ try:
             for line in self.lines:
                 tk.Label(lineList, text=f"{line[1][0][2]} - {line[1][-1][2]}").grid(row=count,column=0)
                 tk.Button(lineList, text=f"{line[0][0]}", bg=f"{line[-1]}", command=lambda line=line, station=None: self.lineinfo(line=line, station=None)).grid(row=count,column=1)
+                print(line[-1])
                 lineList.title(self.strings["Alle Linien (insgesamt /count)"].replace("/count", str(count+1)))
                 count += 1
         def delete_selected_connection(self):
@@ -1227,7 +1228,7 @@ try:
 
             name = tk.Label(self.info, text=f'{self.strings["Name:"]} {line[0][0]}')
             color = tk.Label(self.info, text=f'{self.strings["Farbe:"]} {line[-1]}', bg=f"{line[-1]}")
-            taktOfLine = tk.Label(self.info, text=f'{self.strings["Takt:"]} {line[0][2]}')
+            taktOfLine = tk.Label(self.info, text=f'{self.strings["Takt:"]} {line[0][2][0]}')
 
             name.pack()
             color.pack()

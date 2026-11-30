@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <ns0:path d="M 10 20 L 12 27 H 20 L 22 20 Z" />
+  <ns0:path d="M 14 20 L 15 27" />
+  <ns0:path d="M 18 20 L 17 27" />
+  <ns0:path d="M 8 20 C 8 15, 24 15, 24 20" />
+  <ns0:circle cx="16" cy="12" r="2" />
+  <ns0:path d="M 16 10 C 17 8, 19 8, 20 9" />
+</ns0:svg>

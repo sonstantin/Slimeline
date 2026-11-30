@@ -1,3 +1,6 @@
+*Zurzeit werden die Graphiken verbessert*
+
+
 # 🚇 Slimeline
 
 Slimeline ist eine interaktive Desktop-Anwendung zum Planen, Erstellen und Verwalten von eigenen Verkehrsnetzwerken (z. B. U-Bahn- oder Busnetze). Die Anwendung wurde mit Python und Tkinter entwickelt und bietet eine grafische Oberfläche, mit der Stationen frei platziert, Linien gezogen, Fahrzeiten definiert und sogar optimale Routen inklusive Takt- und Wartezeiten berechnet werden können.
